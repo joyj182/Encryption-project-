@@ -1,33 +1,44 @@
 class Main {
+
+  // functions
+  //joy:
+  String superHard(String text){
+    String bld = "";
+    String[] word = text.split(" "); 
+    /* 
+    text.split(" ") - it breaks a string of text into individual words thats seperated by a space and places it in a array 
+    */
+    for (int x = 0; x < word.length; x++){
+      if(x % 2 == 0){   //odd - reversed (java starts counting at 0)
+        for (int t = word[x].length() - 1; t >= 0; t--) {
+            bld += word[x].charAt(t);
+        }
+      } 
+
+      else{ //even - shift by 2
+        for(int t =0; t<word[x].length(); t++){
+          char c = (char)(word[x].charAt(t)+2);
+          bld += c;
+        }
+      }
+    }
+
+    return bld;
+  }
+  //end
+
   public static void main(String[] args) {
     (new Main()).init();
   }
-  void print(Object o){ System.out.println(o);}
-  void printt(Object o){ System.out.print(o);}
+  
+
 
   void init(){
-
-    // Challenge1: Read in the file Original.txt and store it in a variable
-   
+  //temperary code
+    String text ="Hello World"; //joy testing
+    System.out.println( superHard(text) );
 
     
+    
   }
-
-   // Challenge2: 
-  //  Write the function encode that takes in a string
-  //  and create a new string that using a caesar cipher 
-  // by shifting all ascii values by 3.  Don't worry about
-  // wrapping arount the alphabet.
-
-  // Challenge3: 
-  //  Write the function decode that takes in a string
-  //  and reverses what the function in chanllenge 2
-  //  so that you get the original message.
-
-  
-  int randInt(int lower, int upper){
-    int range = upper - lower;
-    return (int)(Math.random()*range+lower);
-  }
-
 }
