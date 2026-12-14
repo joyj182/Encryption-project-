@@ -5,9 +5,9 @@ class Main {
   String superHard(String text){
     String bld = "";
     String[] word = text.split(" "); 
-    /* 
-    text.split(" ") - it breaks a string of text into individual words thats seperated by a space and places it in a array 
-    */
+      
+      /*text.split(" ") - it breaks a string of text into individual words thats seperated by a space and places it in a array */
+
     for (int x = 0; x < word.length; x++){
       if(x % 2 == 0){   //odd - reversed (java starts counting at 0)
         for (int t = word[x].length() - 1; t >= 0; t--) {
@@ -22,7 +22,6 @@ class Main {
         }
       }
     }
-
     return bld;
   }
   //end
