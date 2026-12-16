@@ -13,6 +13,7 @@ class Main {
         for (int t = word[x].length() - 1; t >= 0; t--) {
             bld += word[x].charAt(t);
         }
+      bld += " ";
       } 
 
       else{ //even - shift by 2
@@ -20,24 +21,23 @@ class Main {
           char c = (char)(word[x].charAt(t)+2);
           bld += c;
         }
+      bld += " ";
       }
     }
     return bld;
   }
+
+  
   //end
 
   public static void main(String[] args) {
     (new Main()).init();
   }
-  
-
 
   void init(){
   //temperary code
-    String text ="Hello World"; //joy testing
-    System.out.println( superHard(text) );
-
-    
+    String text ="Hello, my name is joy the best"; //joy testing
+    System.out.println( superHard(text) );  
     
   }
 }
